@@ -1,0 +1,10 @@
+# Objets 
+## Personnes
+### Date de naissance
+### Lieu de naissance
+### Origine 
+### Canton
+### Formation
+### Parti politique
+
+
