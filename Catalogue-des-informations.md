@@ -7,6 +7,7 @@
 ### Formation
 ### Profession
 ### Parti politique
+### Fonction parti politique
 ## Organisation
 ### Législatif communal
 ### Législatif cantonal
@@ -14,6 +15,7 @@
 ### Législatures Conseil national
 ### Associations
 ### Groupe politique Conseil national
+### Fonction au Conseil national
 ### Commissions Conseil national
 ### Profil politique
 
