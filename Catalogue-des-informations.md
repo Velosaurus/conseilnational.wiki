@@ -5,13 +5,16 @@
 ### Origine 
 ### Canton
 ### Formation
+### Profession
 ### Parti politique
 ## Organisation
-### Parlement
-### Année d'élection
-### Association
-### Groupe politique
-### Commissions
+### Législatif communal
+### Législatif cantonal
+### Année d'élection Conseil national
+### Législatures Conseil national
+### Associations
+### Groupe politique Conseil national
+### Commissions Conseil national
 ### Profil politique
 
 
