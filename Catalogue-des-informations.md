@@ -22,8 +22,10 @@
 * Se représente aux élections du 22 octobre 2023
 Est élu-e le 22 octobre 2023
 ## Relations entre objets
-* cneho
-* ncejj
+* La proportion de profils travaillant dans les secteurs primaire, secondaire et tertiaire
+* Âge moyen d'entrée au Conseil national
+* Â moyen de départ du Conseil national
+* Nombre de législatures moyen par élu-e
 
 
 
