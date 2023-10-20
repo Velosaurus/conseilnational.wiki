@@ -19,7 +19,7 @@
 * Commissions Conseil national
 * Profil politique
 * Thématiques 
-* Se représente aux élection du 22 octobre 2023
+* Se représente aux élections du 22 octobre 2023
 Est élu-e le 22 octobre 2023
 ## Relations entre objets
 * cneho
