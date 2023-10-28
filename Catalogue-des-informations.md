@@ -27,7 +27,7 @@ Définition: cette classe est celle des institutions démocratiques auxquelles a
 * Profil politique
 * Thématiques 
 * Se représente aux élections du 22 octobre 2023
-Est réélu-e le 22 octobre 2023
+* Est réélu-e le 22 octobre 2023
 ### Relations entre objets
 * La proportion de profils travaillant dans les secteurs primaire, secondaire et tertiaire
 * Âge moyen d'entrée au Conseil national
