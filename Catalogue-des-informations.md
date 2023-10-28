@@ -31,7 +31,7 @@ Est réélu-e le 22 octobre 2023
 ### Relations entre objets
 * La proportion de profils travaillant dans les secteurs primaire, secondaire et tertiaire
 * Âge moyen d'entrée au Conseil national
-* Â moyen de départ du Conseil national
+* Âge moyen de départ du Conseil national
 * Nombre de législatures moyen par élu-e
 
 
