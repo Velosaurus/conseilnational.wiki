@@ -1,6 +1,6 @@
 # Conseillères et conseillers nationaux (2019-2023)
 Le Conseil national suisse est composé de 200 membres élus au suffrage proportionnel issus les 26 cantons helvétiques. Ce dernier constitue avec le Conseil des Etats l'organe législatif suisse, soit l'Assemblée fédérale. 
-Dans ce travail, il s'agira de déterminer à quel âge les conseillères et conseillers nationaux sont élus et à quel âge ils quitte le Conseil national. Ainsi, nous pourrons déterminer combien de législatures moyen ces élu-e-s occupent leur siège à Berne. Enfin, nous chercherons à comprendre le proportion des classes sociaux-professionnelles des représentant-e-s au Conseil afin de dresser des profils.
+Dans ce travail, il s'agira de déterminer de quel parti politique les conseillères et conseillers nationaux sont élu-e-s et dans quelle(s) commission(s) du Conseil national ils et elles siègent. Enfin, nous chercherons à comprendre la proportion des classes sociaux-professionnelles des représentant-e-s au Conseil au sein des différents partis politiques représentés afin de dresser des profils.
 
 ## Objets (avec propriétés)
 
@@ -12,27 +12,23 @@ Définition: cette classe est celle des membres élus au Conseil national
 * Canton
 * Formation
 * Profession
-* Parti politique
-* Fonction parti politique
 ### Organisation
-Définition: cette classe est celle des institutions démocratiques auxquelles appartiennent les membres du Conseil national
+Définition: cette classe est celle des institutions démocratiques et partis politiques auxquelles appartiennent les membres du Conseil national
 * Législatif communal
 * Législatif cantonal
 * Année d'élection Conseil national
 * Législatures Conseil national
 * Associations
-* Groupe politique Conseil national
-* Fonction au Conseil national
+* Groupe/parti politique Conseil national
+* Fonction groupe/parti politique
 * Commissions Conseil national
 * Profil politique
 * Thématiques 
-* Se représente aux élections du 22 octobre 2023
-* Est réélu-e le 22 octobre 2023
 ### Relations entre objets
-* La proportion de profils travaillant dans les secteurs primaire, secondaire et tertiaire
-* Âge moyen d'entrée au Conseil national
-* Âge moyen de départ du Conseil national
-* Nombre de législatures moyen par élu-e
+* La proportion au sein des partis politiques de profils travaillant dans les secteurs primaire, secondaire et tertiaire
+* Quel(le) élu-e au Conseil national est issu-e de quel parti politique
+* Les élu-e-s représenté-e-s dans quelle(s) commission(s) du Conseil national
+* 
 
 
 
