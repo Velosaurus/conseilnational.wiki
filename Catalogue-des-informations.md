@@ -21,6 +21,7 @@ Définition: une profession caractérisée par une spécificité exigeant un app
 * Nom de la profession
 * Secteur primaire, secondaire et tertiaire
 ### Organisation politique
+Définition: groupe de personnes partageant des idées politiques communes et réunies en association
 * Nom du parti politique
 * Fonction
 * Année d'élection
