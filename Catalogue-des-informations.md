@@ -63,7 +63,7 @@ Définition: cette classe est celle des commissions thématique auxquelles appar
 * Membres
 
 ## Relations entre objets
-* La proportion au sein des partis politiques de profils travaillant dans les secteurs primaire, secondaire et tertiaire
+* La proportion au sein des partis politiques de profils socio-économique travaillant dans les secteurs primaire, secondaire et tertiaire
 * Quel(le) élu-e au Conseil national est issu-e de quel parti politique
 * Les élu-e-s représenté-e-s dans quelle(s) commission(s) du Conseil national
 
